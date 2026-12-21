@@ -103,11 +103,11 @@ const AppContent = () => {
 
       {!hideHeaderFooterRoutes.includes(location.pathname) && <Footer />}
 
-       {location.pathname === "/" && (
+       {/* {location.pathname === "/" && (
         <Suspense fallback={null}>
           <BusinessCheckAutoPopup />
         </Suspense>
-      )}
+      )} */}
     </>
   );
 };

@@ -70,11 +70,6 @@ const Header = () => {
         <div className="header-left-side d-flex align-items-center">
           <ul className="d-flex desktop-nav-menu">
             <li>
-              <a exact="true" href="/" className="nav-link">
-                Home
-              </a>
-            </li>
-            <li>
               <a href="/about" className="nav-link">
                 About Us
               </a>
@@ -98,6 +93,12 @@ const Header = () => {
             <li>
               <a href="/contact" className="nav-link">
                 Contact
+              </a>
+            </li>
+
+            <li>
+              <a exact="true" href="https://ahaan-software-consulting-llp.vercel.app/bpo-contact-center-services" className="nav-link">
+                BPO Services
               </a>
             </li>
           </ul>

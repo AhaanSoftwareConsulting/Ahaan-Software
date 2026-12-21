@@ -55,13 +55,13 @@ const MobileSidebar = ({ isOpen, setSidebarOpen, toggleButtonRef }) => {
     >
       <div style={styles.contentWrapper} className="content-wrapper">
         <div style={styles.navLinks} className="nav-links">
-          <NavLink
+          {/* <NavLink
             to="/"
             className={({ isActive }) => (isActive ? "active" : "")}
             onClick={() => setSidebarOpen(false)}
           >
             <HiHome style={{ marginRight: "8px", fontSize: "22px" }} /> Home
-          </NavLink>
+          </NavLink> */}
           <NavLink
             to="/about"
             className={({ isActive }) => (isActive ? "active" : "")}
@@ -124,6 +124,17 @@ const MobileSidebar = ({ isOpen, setSidebarOpen, toggleButtonRef }) => {
               style={{ marginRight: "8px", fontSize: "22px" }}
             />{" "}
             Contact us
+          </NavLink>
+
+          <NavLink
+            to="https://ahaan-software-consulting-llp.vercel.app/bpo-contact-center-services"
+            className={({ isActive }) => (isActive ? "active" : "")}
+            onClick={() => setSidebarOpen(false)}
+          >
+            <BsFillTelephoneFill
+              style={{ marginRight: "8px", fontSize: "22px" }}
+            />{" "}
+            BPO Services
           </NavLink>
         </div>
 
